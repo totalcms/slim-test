@@ -13,7 +13,7 @@ namespace Tests;
 
 use DI\Bridge\Slim\Bridge;
 use DI\Container;
-use Nekofar\Slim\Test\TestCase as BaseTestCase;
+use TotalCMS\Slim\Test\TestCase as BaseTestCase;
 use Psr\Http\Message\ResponseInterface as Response;
 use Psr\Http\Message\ServerRequestInterface as Request;
 

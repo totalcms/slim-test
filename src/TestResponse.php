@@ -9,10 +9,10 @@
 
 declare(strict_types=1);
 
-namespace Nekofar\Slim\Test;
+namespace TotalCMS\Slim\Test;
 
 use Fig\Http\Message\StatusCodeInterface;
-use Nekofar\Slim\Test\Traits\HttpResponseJsonAssertsTrait;
+use TotalCMS\Slim\Test\Traits\HttpResponseJsonAssertsTrait;
 use PHPUnit\Framework\Assert;
 use Psr\Http\Message\ResponseInterface as Response;
 

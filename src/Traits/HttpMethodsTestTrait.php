@@ -9,10 +9,10 @@
 
 declare(strict_types=1);
 
-namespace Nekofar\Slim\Test\Traits;
+namespace TotalCMS\Slim\Test\Traits;
 
 use Fig\Http\Message\RequestMethodInterface;
-use Nekofar\Slim\Test\TestResponse;
+use TotalCMS\Slim\Test\TestResponse;
 use Psr\Http\Message\MessageInterface;
 use Psr\Http\Message\ServerRequestInterface;
 use Slim\Psr7\Factory\ServerRequestFactory;

@@ -27,7 +27,7 @@ Requires Slim Framework 4 and PHP 8.1 or newer.
 ## Usage
 
 ```php
-use Nekofar\Slim\Test\Traits\AppTestTrait;
+use TotalCMS\Slim\Test\Traits\AppTestTrait;
 use PHPUnit\Framework\TestCase as BaseTestCase;
 
 class TestCase extends BaseTestCase 

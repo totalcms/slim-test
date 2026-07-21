@@ -9,7 +9,7 @@
 
 declare(strict_types=1);
 
-namespace Nekofar\Slim\Test\Traits;
+namespace TotalCMS\Slim\Test\Traits;
 
 trait HttpHeadersTestTrait
 {

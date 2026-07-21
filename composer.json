@@ -17,6 +17,10 @@
     {
       "name": "Milad Nekofar",
       "email": "milad@nekofar.com"
+    },
+    {
+      "name": "Joe Workman",
+      "email": "joe@workmanmail.com"
     }
   ],
   "require": {
@@ -50,7 +54,7 @@
   },
   "autoload": {
     "psr-4": {
-      "Nekofar\\Slim\\Test\\": "src/"
+      "TotalCMS\\Slim\\Test\\": "src/"
     }
   },
   "autoload-dev": {
@@ -71,8 +75,5 @@
     "test:lint": "./vendor/bin/php-cs-fixer fix -v --dry-run",
     "test:types": "./vendor/bin/phpstan analyse --ansi",
     "test:unit": "./vendor/bin/phpunit"
-  },
-  "conflict": {
-    "nekofar/slim-test": "*"
   }
 }
