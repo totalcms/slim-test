@@ -12,9 +12,9 @@ declare(strict_types=1);
 namespace TotalCMS\Slim\Test;
 
 use Fig\Http\Message\StatusCodeInterface;
-use TotalCMS\Slim\Test\Traits\HttpResponseJsonAssertsTrait;
 use PHPUnit\Framework\Assert;
 use Psr\Http\Message\ResponseInterface as Response;
+use TotalCMS\Slim\Test\Traits\HttpResponseJsonAssertsTrait;
 
 /**
  * @mixin Response

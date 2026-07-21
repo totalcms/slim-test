@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.0.0] - 2026-07-21
+
+Hard fork of nekofar/slim-test, published as `totalcms/slim-test`.
+
+### Breaking Changes
+
+- Rename package to `totalcms/slim-test`
+- Rename namespace `Nekofar\Slim\Test` to `TotalCMS\Slim\Test`
+
+### Features
+
+- Add HEAD request support (`head()` test helper)
+- Add file-upload testing support (temp copy of uploaded files)
+- Support `illuminate/testing` 12 alongside 11
+
+### Miscellaneous
+
+- Replace `nekofar/dev-tools` with a direct php-cs-fixer dev dependency
+- Update repository metadata for the totalcms fork
+
 ## [3.2.5] - 2024-02-03
 
 ### Documentation

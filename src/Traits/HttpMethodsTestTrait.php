@@ -12,11 +12,11 @@ declare(strict_types=1);
 namespace TotalCMS\Slim\Test\Traits;
 
 use Fig\Http\Message\RequestMethodInterface;
-use TotalCMS\Slim\Test\TestResponse;
 use Psr\Http\Message\MessageInterface;
 use Psr\Http\Message\ServerRequestInterface;
 use Slim\Psr7\Factory\ServerRequestFactory;
 use Slim\Psr7\UploadedFile;
+use TotalCMS\Slim\Test\TestResponse;
 
 trait HttpMethodsTestTrait
 {

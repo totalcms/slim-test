@@ -38,19 +38,7 @@
   },
   "config": {
     "preferred-install": "dist",
-    "sort-packages": true,
-    "allow-plugins": {
-      "dealerdirect/phpcodesniffer-composer-installer": true,
-      "infection/extension-installer": true,
-      "pestphp/pest-plugin": true,
-      "phpstan/extension-installer": true,
-      "composer/installers": true
-    }
-  },
-  "extra": {
-    "branch-alias": {
-      "dev-develop": "4.x-dev"
-    }
+    "sort-packages": true
   },
   "autoload": {
     "psr-4": {
@@ -62,18 +50,13 @@
       "Tests\\": "tests/"
     }
   },
-  "minimum-stability": "dev",
-  "prefer-stable": true,
   "scripts": {
-    "infection": "./vendor/bin/infection --threads=4",
     "lint": "./vendor/bin/php-cs-fixer fix -v",
     "test": [
       "@test:lint",
-      "@test:types",
       "@test:unit"
     ],
     "test:lint": "./vendor/bin/php-cs-fixer fix -v --dry-run",
-    "test:types": "./vendor/bin/phpstan analyse --ansi",
     "test:unit": "./vendor/bin/phpunit"
   }
 }
