@@ -13,9 +13,9 @@ namespace Tests;
 
 use DI\Bridge\Slim\Bridge;
 use DI\Container;
-use Nekofar\Slim\Test\TestCase as BaseTestCase;
 use Psr\Http\Message\ResponseInterface as Response;
 use Psr\Http\Message\ServerRequestInterface as Request;
+use TotalCMS\Slim\Test\TestCase as BaseTestCase;
 
 abstract class TestCase extends BaseTestCase
 {
@@ -66,6 +66,12 @@ abstract class TestCase extends BaseTestCase
             } elseif ('four' === $type) {
                 $response->getBody()->write('[{"one":1,"two":"2"}]');
             }
+
+            return $response;
+        });
+
+        $this->app->any('/upload', function (Response $response): Response {
+            $response->getBody()->write('{"file":"uploaded"}');
 
             return $response;
         });

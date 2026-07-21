@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Nekofar\Slim\Test;
+namespace TotalCMS\Slim\Test;
 
-use Nekofar\Slim\Test\Traits\AppTestTrait;
 use PHPUnit\Framework\TestCase as BaseTestCase;
+use TotalCMS\Slim\Test\Traits\AppTestTrait;
 
 /**
  * Base test case for Slim application tests.
