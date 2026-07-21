@@ -41,7 +41,6 @@ trait HttpMethodsTestTrait
      * Visit the given URI with a HEAD request.
      *
      * @param array<string, array<string>|string> $headers
-     * @param string $uri
      */
     final public function head(string $uri, array $headers = []): TestResponse
     {
@@ -90,11 +89,7 @@ trait HttpMethodsTestTrait
     /**
      * Visit the given URI with a POST request and upload a file.
      *
-     * @param string $uri
-     * @param string $file
-     * @param string $mime
-     * @param string $name
-     * @param array<string, mixed>  $data
+     * @param array<string, mixed>                $data
      * @param array<string, array<string>|string> $headers
      */
     final public function postUpload(string $uri, string $file, string $mime, string $name = 'file', array $data = [], array $headers = []): TestResponse

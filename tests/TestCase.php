@@ -72,6 +72,7 @@ abstract class TestCase extends BaseTestCase
 
         $this->app->any('/upload', function (Response $response): Response {
             $response->getBody()->write('{"file":"uploaded"}');
+
             return $response;
         });
 
