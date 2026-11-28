@@ -218,7 +218,6 @@ final class TestResponse
      */
     public function __get(string $key): mixed
     {
-        /* @phpstan-ignore-next-line */
         return $this->baseResponse->{$key};
     }
 
@@ -229,7 +228,6 @@ final class TestResponse
      */
     public function __isset(string $key)
     {
-        /* @phpstan-ignore-next-line */
         return isset($this->baseResponse->{$key});
     }
 
@@ -240,7 +238,6 @@ final class TestResponse
      */
     public function __call(string $method, array $args): mixed
     {
-        /* @phpstan-ignore-next-line */
         return $this->baseResponse->{$method}(...$args);
     }
 }

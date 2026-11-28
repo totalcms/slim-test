@@ -3,6 +3,7 @@ parameters:
     paths:
         - src
 
-    checkMissingIterableValueType: true
-    checkGenericClassInNonGenericObjectType: false
     reportUnmatchedIgnoredErrors: true
+    ignoreErrors:
+        # Slim\App is generic over its container; this library takes any.
+        - identifier: missingType.generics

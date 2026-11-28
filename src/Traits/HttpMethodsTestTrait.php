@@ -114,7 +114,7 @@ trait HttpMethodsTestTrait
             $tempFile,
             basename($file),
             $mime,
-            filesize($tempFile),
+            filesize($tempFile) ?: null,
             UPLOAD_ERR_OK,
         );
         $uploadedFiles[$name] = $uploadedFile;
