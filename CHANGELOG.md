@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [5.0.0] - Unreleased
+
+### Breaking Changes
+
+- Require PHP 8.4.1 or newer (was 8.1)
+- Require PHPUnit 13 (was 11)
+- Require `selective/test-traits` ^4.1 (2.x and 3.x are dropped)
+
+No source changes: the helpers and assertions are the same as in 4.0.0. Projects on PHPUnit 11 or PHP 8.1 to 8.3 stay on 4.x.
+
 ## [4.0.0] - 2026-07-21
 
 Hard fork of nekofar/slim-test, published as `totalcms/slim-test`.
