@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [5.1.0] - 2026-11-28
+
+### Added
+
+- Allow `illuminate/testing` 13, beside 11 and 12
+
 ## [5.0.0] - 2026-11-28
 
 ### Breaking Changes
