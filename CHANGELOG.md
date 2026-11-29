@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [5.0.0] - Unreleased
+## [5.0.0] - 2026-11-28
 
 ### Breaking Changes
 
@@ -10,7 +10,15 @@ All notable changes to this project will be documented in this file.
 - Require PHPUnit 13 (was 11)
 - Require `selective/test-traits` ^4.1 (2.x and 3.x are dropped)
 
-No source changes: the helpers and assertions are the same as in 4.0.0. Projects on PHPUnit 11 or PHP 8.1 to 8.3 stay on 4.x.
+The helpers and assertions are the same as in 4.0.0. Projects on PHPUnit 11 or PHP 8.1 to 8.3 stay on 4.x.
+
+### Fixed
+
+- An uploaded test file whose size cannot be read is given no size, not `false`
+
+### Internal
+
+- Static analysis runs in CI again, on PHPStan 2
 
 ## [4.0.0] - 2026-07-21
 
